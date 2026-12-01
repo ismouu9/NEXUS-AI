@@ -95,3 +95,6 @@ Faire évoluer NEXUS AI vers un assistant personnel intelligent, personnalisable
 Développé avec passion dans le cadre d'un projet d'innovation technologique.
 
 **Auteur : ismouu9**
+## 🖥️ Aperçu de NEXUS AI
+
+![Interface de NEXUS AI](Capture d’écran.png)
