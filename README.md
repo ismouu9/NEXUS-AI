@@ -1,4 +1,8 @@
 # ✦ NEXUS AI
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-red?logo=streamlit)
+![Ollama](https://img.shields.io/badge/AI-Ollama-black)
+![License](https://img.shields.io/badge/Project-Personal-purple)
 
 ### Votre assistant intelligent local
 
