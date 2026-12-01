@@ -1,0 +1,13 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/
+documents/
+exports/
+*.db
+*.sqlite
+*.sqlite3
+.streamlit/secrets.toml
