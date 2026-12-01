@@ -76,5 +76,22 @@ Les conversations et les informations mémorisées sont stockées localement dan
 ## 🏆 Projet
 
 Développé dans le cadre d'un concours d'innovation et d'intelligence artificielle.
+---
+
+## 🎯 Objectif du projet
+
+NEXUS AI a pour ambition de proposer un assistant intelligent, accessible et évolutif, capable d'aider les utilisateurs à organiser leurs idées, analyser leurs documents et interagir avec une intelligence artificielle locale.
+
+## 🔒 Confidentialité
+
+NEXUS AI utilise Ollama pour exécuter un modèle d'intelligence artificielle localement sur l'ordinateur de l'utilisateur.
+
+## 🚀 Vision
+
+Faire évoluer NEXUS AI vers un assistant personnel intelligent, personnalisable et respectueux de la vie privée.
+
+---
+
+Développé avec passion dans le cadre d'un projet d'innovation technologique.
 
 **Auteur : ismouu9**
