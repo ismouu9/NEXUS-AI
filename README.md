@@ -97,4 +97,4 @@ Développé avec passion dans le cadre d'un projet d'innovation technologique.
 **Auteur : ismouu9**
 ## 🖥️ Aperçu de NEXUS AI
 
-![Interface de NEXUS AI](Capture d’écran.png)
+![Interface de NEXUS AI](<Capture d'écran 2026-12-01 182324.png>)
